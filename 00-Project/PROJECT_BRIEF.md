@@ -1,7 +1,7 @@
 # Multipath Retirement project brief
 
-Date: December 8, 2026
-Status: Working draft derived from PROJECT_HANDOVER.md. Layout approved; new strategy proposals await founder review.
+Updated: December 9, 2026
+Status: Step 0 working baseline reviewed. Confirmed direction and operating process approved; proposed website strategy remains subject to founder decisions.
 
 ## Confirmed direction
 
@@ -37,8 +37,8 @@ A new agent can explain the vision, website-first strategy, confirmed decisions,
 - First research question and publication priorities.
 - Domain, hosting, theme, plugins, staging, and WordPress access.
 - Feedback collection, privacy approach, final no-advice and responsibility disclaimer wording and placement, and validation thresholds.
-- Repository visibility and workflow; authorization for any commit or push.
-- Scope and authorization for a read-only simulator review.
-- Approval of draft operating and editorial standards.
+- Repository visibility is founder-confirmed private. Future repository workflow and new commit/push operations require the applicable authorization.
+- Further simulator verification beyond the December 9 read-only source inventory, as needed for specific claims.
+- Further details beyond the December 9 approved working process; final disclosures and explicitly proposed choices remain open.
 
 Sources: PROJECT_HANDOVER.md, sections 2-4 and 6-9; founder chat on December 8, 2026 approving the document layout and confirming the working brand, calculator positioning, no-financial-advice requirement, and intended responsibility disclaimer. Remaining proposals are not approved by these decisions.

@@ -1,56 +1,56 @@
-# Multipath product overview
+# Multipath Retirement product overview
 
-Date: December 8, 2026
-Status: Provisional. No simulator source inspection or execution has been performed for this workspace.
+Reviewed: December 9, 2026
+Status: Read-only source inventory completed; deployed behavior and numerical accuracy have not been independently validated.
 
-## Evidence boundary
+For adjustable inputs, strategy constraints, export fields, units, and interpretation rules, use the [simulation and export reference](SIMULATION_AND_EXPORT_REFERENCE.md). Read this overview for orientation; consult that reference when proposing comparisons or interpreting a supplied package.
 
-The historical descriptions below come from PROJECT_HANDOVER.md, section 5, which summarizes earlier discussions. They are not verified implementation specifications. The current operating and export capabilities in the next section were confirmed by the founder in chat on December 8, 2026; they have not been independently inspected. No simulation outputs or sample export packages have been received in this workspace.
+## Evidence and operating workflow
 
-## Founder-confirmed operation and output handoff
+Reviewed source: D:\stuff\cursor\RetirementSimulator, local branch llm_assist at bdfe881189cdcdcae38da86c883d901ea72ff546, locally 16 commits ahead of its tracking reference. Source working tree was clean before and after inspection. No fetch, build, test execution, database access, simulation, or source modification was performed. This revision is not assumed to be deployed. The sibling IncomeTaxCalculator repository was not inspected.
 
-- The software is currently driven through its web UI only. The founder defines the actual input scenarios and runs the simulations.
-- The founder can provide screenshots of simulation output for agents to include in WordPress content.
-- The software can generate output packages intended for LLM interpretation. These include the household definition, scenarios defined for that household, and corresponding simulation results.
-- Agents can use supplied packages to understand the household and comparisons, interpret actual results, and prepare explanatory WordPress content. Screenshots can provide supporting visuals.
+The founder defines actual input scenarios and runs simulations through the web UI. Agents suggest questions and comparisons, then interpret supplied screenshots and LLM packages for WordPress drafts. CLI/API capabilities in source do not authorize agents to run the software. No actual founder-generated result package or screenshots have been examined here.
 
-Package format, schema, units, metadata, completeness, and any embedded interpretation remain uninspected. Do not assume API, CLI, MCP, automated execution, or direct simulator access from the existence of this export facility.
+## Architecture and flow
 
-## Proposed artifact intake
+Source paths below are relative to the reviewed simulator checkout.
 
-When the founder provides a sample, inspect its actual contents and identify which screenshots, scenarios, and results belong together. Record available provenance and missing context, preserve original values, and check that publication material contains no identifying household information. Export inspection can support article preparation; it does not independently verify simulator implementation.
-
-## Historically described architecture
-
-| Component | Historical description | Verification |
+| Component | Finding | Evidence |
 |---|---|---|
-| Frontend | React single-page application | Pending |
-| Backend | ASP.NET Core API, .NET 8 | Pending |
-| Database | PostgreSQL 16 | Pending |
-| Infrastructure | Docker Compose and Nginx | Pending |
-| Authentication | Auth0; Google and email/password login; email verification | Pending |
-| Access controls | API disclaimer checks and tier-based usage limits | Pending |
-| Source location | D:\stuff\cursor\RetirementSimulator | Founder-reported; access not checked or authorized |
+| Web | React 18 / TypeScript / Vite SPA, Auth0 client, Recharts | RetirementSimulator.Web/package.json:12-26; docs/OVERVIEW.md section 2 |
+| API | ASP.NET Core targeting net10.0, JWT authentication, disclaimer filter | src/RetirementSimulator.Api/RetirementSimulator.Api.csproj:27; Program.cs:97,150 |
+| Data | EF Core 10, Npgsql PostgreSQL provider, SQLite export dependency | src/RetirementSimulator.Data/RetirementSimulator.Data.csproj:8-24 |
+| Core | net10.0 engine; sibling tax-engine dependency | src/RetirementSimulator.Core/RetirementSimulator.Core.csproj:4-8 |
+| CLI | Database operations and run export exist; not executed | src/RetirementSimulator.Cli/Program.cs:17-18,202-226 |
 
-## Historically described capabilities
+Current source targets .NET 10, superseding the historical .NET 8 description for this revision. PostgreSQL server version 16, Docker Compose/Nginx deployment, production settings, live Auth0 providers, and actual tier quotas remain unverified.
 
-- Households, scenarios, multiple investment accounts, and account-type distributions.
-- Monte Carlo simulation and deterministic Plan Preview.
-- Two-regime returns with aggressive, balanced, and conservative settings; optional account-specific noise.
-- Retirement sustainability, sequence risk, inflation, longevity, depletion, and outcome distributions.
-- Canadian taxation and drawdown modelling for RRSP/RRIF, TFSA, and corporate investment accounts; deemed-disposition estimates.
-- Comparisons of spending, account withdrawals, pensions, and government benefit commencement, subject to implementation verification.
+Source docs describe web UI -> authenticated API -> household/scenario storage -> background worker -> Core simulation using path sets and tax engine -> stored outputs -> analysis/comparison/report/export. This is an architectural inventory, not an end-to-end runtime test.
 
-Historical return parameters are recorded in the handover. They are not validated forecasts or confirmed current defaults and should not be promoted into research assumptions without review.
+## Main capabilities
 
-## Proposed read-only verification
+Current source documentation describes households and scenarios; RRSP, TFSA, non-registered and CCPC accounts; employment/benefit income; spending bands; retirement timing; contribution-room tracking; and scheduled withdrawals with surplus/deficit strategies. Detailed corporate modelling is optional and restricted to specified provinces and simplifying assumptions.
 
-Obtain separate founder authorization before accessing the simulator source. Inventory architecture, data flows, implemented features, and model limitations with source-file references. Establish:
+The application provides deterministic Plan Preview, Monte Carlo analysis, scenario comparison, path detail, distribution charts, estimated beneficiary wealth, withdrawal schedule search, print-oriented reports, JSON portability, and user-confirmed AI clipboard workflows. Not every documented feature was traced through its implementation or runtime-tested; availability and entitlements in the founder's running application remain unverified.
 
-- Return distributions, regime transitions, correlations, fees, account noise, and inflation process.
-- Longevity treatment, horizon, time-step conventions, and depletion/failure definitions.
-- Tax years and jurisdictions, account rules, withdrawal ordering, and benefit timing.
-- Random seed controls, reproducibility, simulation counts, and available exports.
-- Existing validation evidence and differences between preview and stochastic execution.
+Ordinary scenario editors select installed return profiles and path sets. Exported catalogue definitions and metadata are not a promise of arbitrary UI editing. The detailed reference distinguishes household vs scenario scope and the narrower AI scenario-change whitelist. The founder classifies JSON-based AI scenario changes as experimental: whether this is a preferred way to use the software is unresolved and deferred. This classification does not apply to the separate result-interpretation export packages.
 
-Do not access production databases or modify simulator code for Step 0. Record unavailable evidence as unknown. Transfer verified findings into this document only after an authorized review.
+## Outputs and interpretation
+
+Source confirms an LLM ZIP with household/scenario inputs, one result JSON per selected scenario, v10 input/results schemas, a guide, README, and manifest linking scenario and run IDs. Completed full simulations must match current input revisions. The package carries compact stochastic summaries plus deterministic yearly detail; it is not every stochastic path's ledger.
+
+Plan Preview is an expected-return deterministic illustration, not the median path. Success means no unresolved spending shortfall within the measured horizon, not guaranteed real-world security. Outputs distinguish gross balances, personal income tax, payroll, internal corporate values, and simplified after-tax beneficiary estimates. Actual artifacts must be checked for version, units, horizon, associations, and privacy before interpretation or publication.
+
+## Material model limitations
+
+These are statements in docs/OVERVIEW.md:489-536, not independently verified tax-law conclusions:
+
+- Non-registered yield can be taxed again on withdrawal because adjusted cost basis is not tracked there.
+- Detailed CCPC modelling has province and other restrictions; corporate value at death is excluded from net beneficiary wealth. Salary is not an optimizer lever, and lifetime corporate-tax totals remain future work.
+- Documentation flags an effective-dated Ontario dividend-credit limitation and OAS recovery timing based on withholding without liability reconciliation.
+- Birth-year age gates approximate benefit timing. Working-years modelling excludes self-employment, QPP/Quebec payroll, pension adjustments, spousal RRSPs, and some registered products.
+- docs/OVERVIEW.md:465-487 records coverage gaps. Tests were not executed; no passing-test or numerical-certification claim is made.
+
+The [detailed reference](SIMULATION_AND_EXPORT_REFERENCE.md) records source/documentation discrepancies, including Epsilon, path offsets, schema ranges, and form controls. Raise conflicts with the founder rather than treating exported descriptions as universally authoritative.
+
+Before publishing a study, inspect its actual inputs/results and relevant limitations, and separately scope any required runtime, calibration, numerical, tax-rule, or deployed-version validation. No simulator changes are part of this documentation work.

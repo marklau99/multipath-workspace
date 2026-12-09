@@ -1,51 +1,55 @@
 # Multipath project status
 
-As of: December 8, 2026
-Phase: Step 0 - Project Foundation and Agent Enablement
-Overall state: Foundation drafts reviewed with founder clarifications and authorized for baseline commit/push; Step 0 is incomplete. Remaining proposals still require their own decisions.
+As of: December 9, 2026
+Phase: Step 0 complete - ready for website planning
+Overall state: Step 0 completed locally December 9, 2026. Source inventory, document checks, and fresh-agent acceptance passed; founder approved the working baseline. Founder authorized the closeout commit/push in D018; this document is included in it. Git history and the accompanying chat report establish the result.
 
 ## Verified workspace facts
 
-- Workspace: D:\stuff\agent_zone\multipath-workspace.
-- Directory and file read access verified. Creation of these new documents demonstrates write access to the selected foundation paths, not unrestricted access elsewhere.
-- Before drafting: .git/, README.md, and PROJECT_HANDOVER.md were present; no AGENTS.md was found in the workspace or checked ancestor directories.
-- Branch: main, tracking origin/main. Remote main was reachable through git ls-remote before this baseline commit; no fetch was performed.
+- Workspace: D:\stuff\agent_zone\multipath-workspace. Read/write access verified through foundation work.
+- Branch: main, tracking origin/main. Clean at the start of closeout work.
 - Remote: git@github.com:marklau99/multipath-workspace.git.
-- Before drafting, PROJECT_HANDOVER.md was untracked and no tracked changes were reported.
-- Remote read access was verified through git ls-remote. Repository visibility remains unverified: GitHub CLI returned an authentication error. The authorized push will establish remote write access if successful.
+- Baseline ecd24e5e085f1999ab8487c8db3cdf3765b89838 was committed and pushed successfully December 8, 2026; remote main was verified at that commit then. Remote read/write access was established for that operation.
+- Founder confirmed the repository is private December 9, 2026. This is founder-confirmed, not an independent API check; the earlier GitHub CLI check failed authentication.
+- Source checkout reviewed read-only: D:\stuff\cursor\RetirementSimulator at bdfe881189cdcdcae38da86c883d901ea72ff546 on llm_assist. Working tree clean before and after inspection; branch locally 16 commits ahead of its tracking reference. No assumption that this is the deployed version.
 
-## Foundation status
+## Step 0 checklist
 
-| Item | Status |
+| Item | Status / evidence |
 |---|---|
-| Read handover and inspect workspace/Git context | Complete |
-| Agree document layout | Founder approved December 8, 2026 |
-| Create new foundation drafts | Prepared; content approval pending |
-| Preserve existing README and handover | Preserved during foundation creation and focused branding edits |
-| Expand README navigation | Pending agreement to modify existing file; navigation currently in AGENTS.md |
-| Verify simulator architecture and methods | Pending separate read-only authorization |
-| Confirm working brand and calculator/no-advice positioning | Founder confirmed December 8, 2026; incorporated into foundation drafts |
-| Finalize responsibility disclaimer | Founder intent recorded; wording, placement, and legal effect unresolved |
-| Confirm simulation responsibility and artifact handoff | Founder defines inputs and runs web UI simulations; screenshots and LLM packages available per founder |
-| Inspect a sample output package and screenshots | Pending founder-supplied artifacts; no format or contents independently inspected |
-| Approve project and editorial baseline | Other draft contents remain pending founder review |
-| Fresh-agent acceptance check | Pending agreement and execution |
-| Baseline commit and push | Founder explicitly authorized the eight documents and origin/main destination on December 8, 2026. This document is part of that baseline; Git and the accompanying chat report establish completion. |
+| Workspace, access, Git branch and remote | Complete; observed locally and prior successful push |
+| Repository visibility | Complete by founder confirmation: private |
+| Transfer historical handover | Complete; committed without changing its historical contents |
+| Establish agreed layout and foundational documents | Complete; current proposals and approved decisions distinguished |
+| README navigation | Updated December 9; linked document index and permissions summary |
+| Product architecture, capabilities, assumptions, and limitations inventory | Read-only source review complete; see PRODUCT_OVERVIEW.md for references and scope |
+| Detailed simulation and export reference | Added under D016; source-checked controls, scopes, constraints, result semantics, and discrepancies; real artifact inspection still pending |
+| Agent instructions and logical responsibilities | Working roles/manual handoffs approved December 9; detailed assignments remain open |
+| Editorial standards | Working process approved December 9; final wording and explicitly proposed details remain open |
+| Founder review and initial baseline commit/push | Completed December 8 at ecd24e5; does not approve all unresolved proposals |
+| Fresh-agent acceptance check | Passed; minor wording finding resolved; see STEP_0_REVIEW.md |
+| Founder sign-off on closeout baseline | Working process approved December 9 in D015; other proposals remain open |
+| Closeout commit/push | Authorized December 9 in D018; included in the closeout commit. Verify the resulting commit and remote through Git. |
 
-## Recommended next sequence
+## Next phase
 
-1. Founder reviews the foundation drafts and resolves any scope or governance corrections.
-2. Agree a read-only simulator review, including its source location and permitted scope; replace provisional descriptions with source-referenced findings.
-3. Approve the initial audience and first research question, or record them explicitly as open for the next phase.
-4. Agree the README update and perform a fresh-agent acceptance check.
-5. Complete the explicitly authorized baseline commit and push; continue tracking unresolved Step 0 work separately.
+Agree the initial website audience, scope, and first content question. A sample anonymized LLM package and screenshots can then test the result-to-article workflow. Hosting and purchases remain undecided and unauthorized. Do not start website implementation merely because it appears in the next-phase plan.
 
-Repository visibility can be confirmed by the founder or through a separately agreed read-only GitHub check. Hosting, purchases, and live WordPress setup are not prerequisites for drafting the foundation.
+## Open work outside foundation closeout
 
-## Acceptance criteria
+| Item | When to resolve |
+|---|---|
+| Audience, detailed positioning, visual identity, site navigation/features, first topic | Website planning with founder |
+| Domain, hosting, theme/plugins, staging access | Before authorized implementation/purchase |
+| Final disclaimer wording/placement, privacy, feedback collection, validation measures | Before relevant public features or publication |
+| Experimental AI scenario-change workflow suitability | Founder defers evaluation; not the default workflow; D017 |
+| Real export-package inspection and screenshot workflow | When founder supplies anonymized artifacts |
+| Runtime/deployed version, numerical validation, relevant tax rules and source limitations | Before claims relying on them; separately scoped review |
 
-A new agent with no earlier chat context can read the workspace and explain the vision, revised website-first strategy, confirmed decisions, open questions, evidence limits, and permissions, then propose useful WordPress next steps without repeating the historical discovery process. Step 0 also requires founder review of the baseline and resolution or explicit tracking of remaining verification gaps.
+The initial source inventory is complete; a comprehensive numerical/tax audit is not a foundation deliverable. Documented unknowns must not be represented as verified facts. No sample package has been supplied, and no results have been invented.
 
-## Limitations
+## Acceptance and approval
 
-The simulator, WordPress environment, model outputs, tax assumptions, and external repository settings have not been inspected. No new financial or technical validation is implied by these drafts. The founder explicitly authorized this baseline commit and push on December 8, 2026. Git and the accompanying chat report establish its outcome. No purchases, deployments, or publication have been performed.
+A fresh agent with no earlier chat context must explain the vision, website-first strategy, working brand, calculator/no-advice positioning, founder responsibilities, confirmed decisions, recommendations, unknowns, and permissions, then propose useful WordPress next steps. The reviewer must distinguish source inventory from runtime validation and historical handover status from current status.
+
+Founder sign-off on the working process is recorded in D015. Acceptance testing does not approve other proposals on the founder's behalf. Findings and verification limits are recorded in STEP_0_REVIEW.md.

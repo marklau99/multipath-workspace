@@ -1,7 +1,7 @@
 # Multipath editorial standards
 
-Date: December 8, 2026
-Status: Founder-confirmed positioning below; other standards remain proposals for review. No public content or publishing permission is approved by this document.
+Updated: December 9, 2026
+Status: Working process approved December 9, 2026: founder-defined inputs and execution, evidence-based drafting, independent QA for substantive public analysis, and founder approval before publication. Explicitly labeled details remain proposals. This does not authorize publication.
 
 ## Confirmed website positioning
 
@@ -28,7 +28,7 @@ This proposed copy addresses explanation and advice positioning; it is not a com
 - Independently analyze attributed case facts without reproducing copyrighted articles.
 - Use synthetic or properly anonymized households. Do not place identifying financial records or secrets in the repository.
 
-## Proposed article workflow
+## Approved working article process
 
 1. Research question and brief.
 2. Founder defines the actual input scenarios, considering any research suggestions.
@@ -39,7 +39,7 @@ This proposed copy addresses explanation and advice positioning; it is not a com
 7. WordPress draft and founder review.
 8. Publication only with explicit authorization, then feedback review.
 
-This sequence is a proposal from the handover. There is no verified direct WordPress connection or autonomous publication capability.
+The founder approved the core working process December 9. Exact search presentation, formatting, and review assignments remain implementation details to agree as needed. No direct WordPress connection or autonomous publication capability has been verified.
 
 ## Confirmed simulation handoff and proposed evidence checks
 
@@ -57,6 +57,6 @@ Confirm scenario and model provenance; reconcile chart values to outputs; label 
 
 ## Pending founder decisions
 
-Approve or amend these standards, select the review arrangement, establish disclosure wording, and decide how research outputs and chart source data will be retained. Disclosures and an independent QA process have not yet been completed.
+Select the concrete QA arrangement, establish final disclosure wording and placement, and decide how outputs and chart source data will be retained. Independent QA for substantive public analysis is approved; staffing and execution remain to be arranged. Detailed presentation/intake checklists remain proposals.
 
 Sources: PROJECT_HANDOVER.md, sections 4, 6, and 7; founder positioning and branding notes in chat, December 8, 2026.
